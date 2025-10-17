@@ -1,0 +1,134 @@
+/* --- Topbar --- */
+.topbar {
+  background-color: #fff8eb;
+  border-bottom: 1px solid rgba(247, 156, 29, 0.25);
+  font-size: 0.85rem;
+}
+
+/* --- Navbar principale --- */
+.ziyara-navbar {
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 0.8rem 0;
+  transition: all 0.3s ease;
+}
+
+/* Logo équilibré */
+.logo {
+  height: 190px;
+  width: auto;
+  margin-top: -40px;
+  margin-bottom: -30px;
+  transition: all 0.3s ease;
+}
+.logo:hover { transform: scale(1.03); }
+
+/* Liens */
+.nav-link {
+  color: #222 !important;
+  font-weight: 500;
+  margin: 0 8px;
+  transition: color 0.3s ease;
+}
+.nav-link:hover { color: #f79c1d !important; }
+
+/* Effet pinceau plus fin */
+.link-brush { position: relative; }
+.link-brush::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: -4px;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #f79c1d, #ffd480);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+.link-brush:hover::after { width: 100%; }
+
+/* Boutons plus harmonieux */
+.btn-ziyara, .btn-outline-ziyara, .btn-cta {
+  border-radius: 25px;
+  padding: 7px 16px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+/* Connexion */
+.btn-outline-ziyara {
+  color: #f79c1d;
+  border: 2px solid #f79c1d;
+}
+.btn-outline-ziyara:hover {
+  background-color: #f79c1d;
+  color: white;
+}
+
+/* Créer un compte */
+.btn-ziyara {
+  background-color: #f79c1d;
+  color: #fff;
+  border: none;
+}
+.btn-ziyara:hover { background-color: #e58a09; }
+
+/* CTA Réserver */
+.btn-cta {
+  background: linear-gradient(90deg, #f79c1d, #fbbc04);
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(247,156,29,0.3);
+}
+.btn-cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+/* --- Barre de recherche --- */
+.search-wrapper {
+  background-color: #fffaf3;
+  padding: 0.8rem 0;
+  border-top: 1px solid rgba(247,156,29,0.1);
+}
+.search-bar {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.search-input {
+  flex: 1;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 30px;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  background-color: #fff;
+}
+.search-input:focus {
+  outline: none;
+  border-color: #f79c1d;
+  box-shadow: 0 0 5px rgba(247,156,29,0.3);
+}
+.btn-search {
+  background-color: #f79c1d;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-search:hover {
+  background-color: #e58a09;
+}
+
+/* --- Responsive --- */
+@media (max-width: 992px) {
+  .logo { height: 80px; margin: 0; }
+  .navbar-collapse { background-color: #fff; padding: 1rem; border-radius: 10px; }
+  .btn-cta, .btn-ziyara, .btn-outline-ziyara {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}

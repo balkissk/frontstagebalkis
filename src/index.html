@@ -1,11 +1,52 @@
 <!doctype html>
 <html lang="en">
+<style>
+  /* Masque tout tant qu’Angular n’est pas prêt */
+  app-root {
+    display: none;
+  }
+  app-root[ng-version] {
+    display: block;
+    animation: fadeIn .3s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+</style>
+
+
 <head>
   <meta charset="utf-8">
-  <title>Stage2025</title>
-  <base href="/">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <title>ziyara | Travel Agency App</title>
+
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicons/favicon-16x16.png">
+  <link rel="shortcut icon" type="image/x-icon" href="/assets/img/favicons/favicon.ico">
+  <link rel="manifest" href="/assets/img/favicons/manifest.json">
+  <link rel="stylesheet" href="/assets/login/fonts/icomoon/style.css">
+
+  <link rel="stylesheet" href="/assets/login/css/owl.carousel.min.css">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="/assets/login/css/bootstrap.min.css">
+
+  <!-- Style -->
+  <link rel="stylesheet" href="/assets/login/css/style.css">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Stylesheets -->
+  <link href="/assets/css/theme.css" rel="stylesheet" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Volkhov:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400&display=swap" rel="stylesheet">
 </head>
 <body>
   <app-root></app-root>

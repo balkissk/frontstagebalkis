@@ -1,0 +1,82 @@
+
+
+
+
+
+<!-- 🌍 Topbar -->
+<div class="topbar py-1 small text-secondary">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div>
+      <i class="fas fa-phone-alt text-warning me-2"></i> +216 70 555 444
+      <i class="fas fa-envelope text-warning ms-3 me-2"></i> contact@ziyara.tn
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ✈️ Navbar principale -->
+<nav class="navbar navbar-expand-lg navbar-light ziyara-navbar" data-navbar-on-scroll>
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" routerLink="/">
+      <img src="assets/img/ziyara.png" alt="Ziyara" class="logo me-2" />
+    </a>
+
+    <!-- Bouton mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu principal -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto align-items-lg-center align-items-start">
+
+        <li class="nav-item px-2">
+          <a class="nav-link fw-medium link-brush" routerLink="/voyages">Voyages</a>
+        </li>
+
+        <li class="nav-item dropdown px-2">
+          <a class="nav-link fw-medium dropdown-toggle link-brush" href="#" id="decouvrirDrop"
+             role="button" data-bs-toggle="dropdown" aria-expanded="false">Découvrir</a>
+          <ul class="dropdown-menu border-0 shadow-sm p-2">
+            <li><a class="dropdown-item" routerLink="/destinations/tunisie">🇹🇳 Tunisie authentique</a></li>
+            <li><a class="dropdown-item" routerLink="/experiences/plages">🏖️ Séjours balnéaires</a></li>
+            <li><a class="dropdown-item" routerLink="/experiences/aventure">🏜️ Aventure & désert</a></li>
+            <li><a class="dropdown-item" routerLink="/experiences/culture">🏛️ Culture & patrimoine</a></li>
+          </ul>
+        </li>
+
+
+
+        <!-- Auth -->
+        <li class="nav-item px-2 mt-2 mt-lg-0">
+          <a class="btn btn-outline-ziyara fw-medium" routerLink="/login">Connexion</a>
+        </li>
+        <li class="nav-item px-2 mt-2 mt-lg-0">
+          <a class="btn btn-ziyara fw-medium" routerLink="/signup">Créer un compte</a>
+        </li>
+        <li class="nav-item px-2 mt-2 mt-lg-0">
+          <a class="btn btn-cta fw-medium" routerLink="/reservation">Réserver ✈️</a>
+        </li>
+
+        <!-- Langues -->
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 🔍 Barre de recherche sobre -->
+<div class="search-wrapper">
+  <div class="container">
+    <form class="search-bar d-flex align-items-center justify-content-center">
+      <input class="form-control search-input" type="search" placeholder="Rechercher une destination, un hôtel, une expérience..." />
+      <button class="btn btn-search" type="submit">
+        <i class="fas fa-search me-1"></i> Rechercher
+      </button>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,382 @@
+/* Section principale */
+
+
+/* 🌍 SECTION DESTINATION */
+#destination {
+  background-color: #fff;
+  padding: 4rem 0;
+}
+
+/* 🔹 Tabs régions */
+#destTabs .nav-link {
+  color: #222;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  margin: 0 1rem;
+  cursor: pointer;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+#destTabs .nav-link:hover,
+#destTabs .nav-link.active {
+  color: #00a36c;
+  border-color: #00a36c;
+}
+
+/* 🏨 Carte hôtel */
+.hotel-card {
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.hotel-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* 🖼 Image */
+.image-wrapper img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 3px solid #f1f1f1;
+}
+
+/* 🔸 Badge promotion */
+.badge-promo {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: #fa7436;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 50px;
+}
+
+/* 🧾 Contenu */
+.hotel-card h5 {
+  font-size: 1.05rem;
+}
+
+.text-success {
+  color: #00a36c !important;
+}
+
+.hotel-card p {
+  font-size: 0.9rem;
+}
+
+/* 🟠 Bouton "VOIR L’OFFRE" */
+.btn-offre {
+  background-color: #ffcc00;
+  color: #000;
+  border: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.btn-offre:hover {
+  background-color: #e5b800;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .image-wrapper img {
+    height: 180px;
+  }
+
+  .hotel-card h5 {
+    font-size: 1rem;
+  }
+}
+
+/* 🌴 Section principale */
+  /* 🌍 Section principale */
+/* 🌍 SECTION BOOKING */
+#booking {
+  background-color: #fff;
+  padding: 4rem 0;
+}
+
+/* 🖼 Image + cadre */
+.image-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.image-container img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: all 0.4s ease;
+  display: block;
+}
+
+.image-container:hover img {
+  transform: scale(1.08);
+  filter: brightness(75%);
+}
+
+/* 🧾 Contenu au centre */
+.content-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.image-container:hover .content-box {
+  background-color: rgba(0, 0, 0, 0.35);
+}
+
+/* 🏷 Titres et textes */
+.content-box h4 {
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-bottom: 0.2rem;
+}
+
+.content-box p {
+  margin-bottom: 0.1rem;
+  font-size: 0.9rem;
+}
+
+.content-box h3 {
+  font-weight: 700;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.content-box span {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* 🔴 Bouton J'EN PROFITE */
+.btn-profite {
+  background-color: #fa7436;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  padding: 8px 18px;
+  transition: all 0.3s ease;
+}
+
+.btn-profite:hover {
+  background-color: #d85d23;
+  transform: translateY(-2px);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .image-container img {
+    height: 220px;
+  }
+
+  .content-box h4 {
+    font-size: 1.2rem;
+  }
+
+  .content-box h3 {
+    font-size: 1.3rem;
+  }
+  /* 🌅 Section Hero - ZIYARA */
+  .hero-title {
+    font-size: 3rem;
+    line-height: 1.2;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .text-warning {
+    color: #f79c1d !important; /* Orange doré de Ziyara */
+  }
+
+  .btn-ziyara {
+    background-color: #f79c1d;
+    color: #fff;
+    border-radius: 8px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  .btn-ziyara:hover {
+    background-color: #d8840f;
+  }
+
+  .btn-outline-ziyara {
+    border: 2px solid #f79c1d;
+    color: #f79c1d;
+    border-radius: 50%;
+    padding: 10px;
+    transition: all 0.3s ease;
+  }
+
+  .btn-outline-ziyara:hover {
+    background-color: #f79c1d;
+    color: #fff;
+  }
+
+  .hero-img {
+    max-width: 100%;
+    height: auto;
+    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.1));
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero-title {
+      font-size: 2rem;
+    }
+  }
+  /* 🌈 Fond section */
+  #testimonials {
+    background: linear-gradient(180deg, #fffaf2 0%, #fdfdfd 100%);
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* 🌟 Carte Témoignage */
+  .testimonial-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.5s ease;
+    transform: translateY(0);
+    animation: floatCard 6s ease-in-out infinite;
+  }
+
+  .testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+
+  /* 👤 Avatar */
+  .testimonial-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 1rem;
+    border: 4px solid #f79c1d;
+    box-shadow: 0 0 15px rgba(247, 156, 29, 0.3);
+    animation: rotateAvatar 8s linear infinite;
+  }
+
+  .testimonial-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* 💬 Texte */
+  .testimonial-text {
+    font-style: italic;
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+
+  .testimonial-name {
+    font-weight: 700;
+    color: #0b2343;
+    margin-top: 1rem;
+  }
+
+  .testimonial-location {
+    color: #777;
+    font-size: 0.9rem;
+  }
+
+  /* 🔄 Animations */
+  @keyframes rotateAvatar {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes floatCard {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  /* 🟧 Couleurs ZIYARA */
+  .text-ziyara-orange {
+    color: #f79c1d !important;
+  }
+
+  /* 🎯 Carousel flèches */
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    background-color: #f79c1d;
+    border-radius: 50%;
+    padding: 12px;
+    background-size: 40%;
+  }
+
+  /* 📱 Responsive */
+  @media (max-width: 768px) {
+    .testimonial-card {
+      padding: 1.5rem;
+    }
+    .testimonial-avatar {
+      width: 70px;
+      height: 70px;
+    }
+    #daily-info h2 {
+      font-family: 'Poppins', sans-serif;
+      letter-spacing: 0.5px;
+    }
+
+    #daily-info .text-orange {
+      color: #ff7c54;
+    }
+
+    #daily-info a:hover {
+      transform: scale(1.05);
+      transition: all 0.3s ease;
+    }
+    :host {
+      display: block;
+      animation: fadeIn 0.4s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

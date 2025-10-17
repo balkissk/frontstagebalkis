@@ -1,0 +1,8 @@
+.logo {
+  height: 230px;         /* ✅ très grand */
+  width: auto;
+  object-fit: contain;
+  margin-top: -80px;     /* ✅ fait flotter le logo sans pousser le menu */
+  margin-bottom: -40px;  /* ✅ équilibre verticalement */
+  transition: transform 0.3s ease, margin 0.3s ease;
+}

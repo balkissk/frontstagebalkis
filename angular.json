@@ -87,9 +87,28 @@
               "src/assets"
             ],
             "styles": [
-              "src/styles.css"
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "node_modules/animate.css/animate.min.css",
+              "src/styles.css",
+              "src/assets/login/css/owl.carousel.min.css",
+              "src/assets/login/css/style.css"
+
+
             ],
-            "scripts": []
+            "scripts": [
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
+              "node_modules/jquery/dist/jquery.min.js",
+              "src/assets/vendors/@popperjs/popper.min.js",
+              "src/assets/vendors/bootstrap/bootstrap.min.js",
+              "src/assets/vendors/is/is.min.js",
+              "src/assets/vendors/fontawesome/all.min.js",
+              "src/assets/js/theme.js",
+              "src/assets/login/js/jquery-3.3.1.min.js",
+              "src/assets/login/js/popper.min.js",
+              "src/assets/login/js/bootstrap.min.js",
+              "src/assets/login/js/main.js"
+
+            ]
           }
         }
       }

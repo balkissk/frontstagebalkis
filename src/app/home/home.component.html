@@ -1,0 +1,361 @@
+
+
+
+
+
+
+
+<!-- ===============================================-->
+<!--    Main Content-->
+<!-- ===============================================-->
+<main class="main" id="top">
+
+  <section style="padding-top: 3rem;">
+    <div class="bg-holder" style="background-image:url(/assets/img/hero/hero-bg.svg);">
+    </div>
+    <!--/.bg-holder-->
+
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-5 col-lg-6 order-0 order-md-1 text-end"><img class="pt-7 pt-md-0 hero-img" src="assets/img/hero/hero-img.png" alt="hero-header" /></div>
+        <div class="col-md-7 col-lg-6 text-md-start text-center py-6">
+          <h4 class="fw-bold text-danger mb-3"> Explorez les plus belles destinations de Tunisie et d'ailleurs</h4>
+          <h1 class="hero-title">Voyagez, découvrez et vivez des moments inoubliables</h1>
+          <p class="mb-4 fw-medium text-muted">
+            Avec <span class="text-primary fw-semibold">ZIYARA</span>,
+            réservez vos séjours, circuits et escapades
+            en toute simplicité. <br class="d-none d-xl-block" />
+            Des offres exclusives pour chaque destination, chaque envie !
+          </p>
+
+          <!-- 🎟️ Boutons -->
+          <div class="text-center text-md-start">
+            <a
+              class="btn btn-ziyara btn-lg me-md-4 mb-3 mb-md-0 border-0 shadow"
+              routerLink="/voyages"
+              role="button"
+            >
+              Découvrir nos voyages
+            </a>
+
+            <div class="w-100 d-block d-md-none"></div>
+
+            <a href="#" role="button" data-bs-toggle="modal" data-bs-target="#popupVideo">
+          <span class="btn btn-outline-ziyara round-btn-lg rounded-circle me-3 shadow-sm">
+            <img src="assets/img/hero/play.svg" width="18" alt="play" />
+          </span>
+            </a>
+
+            <span class="fw-medium">Regarder la vidéo</span>
+
+            <!-- 🎥 Modal vidéo -->
+            <div
+              class="modal fade"
+              id="popupVideo"
+              tabindex="-1"
+              aria-labelledby="popupVideo"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                  <iframe
+                    class="rounded"
+                    style="width: 100%; max-height: 500px"
+                    height="500px"
+                    src="https://www.youtube.com/embed/TXdZHZG2_5o"
+                    title="Présentation de Ziyara Travel"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen="allowfullscreen"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================-->
+  <!-- <section> begin ============================-->
+  <!-- <section> close ============================-->
+  <!-- ============================================-->
+
+
+
+
+  <!-- ============================================-->
+  <!-- <section> begin ============================-->
+  <section id="destination" class="pt-5">
+    <div class="container">
+      <!-- 🔹 Titre -->
+      <h2 class="fw-bold text-center text-dark">Nos meilleurs Hôtels en Tunisie</h2>
+      <p class="text-muted text-center mb-4">
+        Réservez maintenant votre hôtel en temps réel
+      </p>
+
+      <!-- 🔹 Onglets régions -->
+      <ul class="nav justify-content-center mb-5" id="destTabs">
+        <li class="nav-item" *ngFor="let region of regions">
+          <a
+            class="nav-link"
+            [class.active]="region === selectedRegion"
+            (click)="selectedRegion = region"
+          >
+            {{ region }}
+          </a>
+        </li>
+      </ul>
+
+      <!-- 🔹 Liste des destinations -->
+      <div class="row justify-content-center">
+        <div
+          class="col-lg-4 col-md-6 mb-4"
+          *ngFor="let dest of destinations | regionFilter:selectedRegion"
+        >
+          <div class="hotel-card shadow-sm">
+            <!-- Image + badge promo -->
+            <div class="image-wrapper position-relative">
+              <img [src]="dest.imageUrl" [alt]="dest.nom" class="img-fluid" />
+              <span class="badge-promo" *ngIf="dest.promo">-{{ dest.promo }}%</span>
+            </div>
+
+            <!-- Contenu -->
+            <div class="p-3">
+              <h5 class="fw-bold text-dark mb-1">{{ dest.nom }}</h5>
+              <p class="text-muted small mb-1">{{ dest.localisation }}</p>
+
+              <!-- Avis ou description -->
+              <p class="text-success small mb-2">
+                <i class="bi bi-check-circle-fill"></i> {{ dest.description }}
+              </p>
+
+              <!-- Prix + bouton -->
+              <div class="d-flex justify-content-between align-items-center">
+                <p class="mb-0 text-dark fw-semibold">
+                  à partir de <span class="fw-bold">{{ dest.prix }} TND</span>
+                </p>
+                <button class="btn-offre">VOIR L’OFFRE</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+  <!-- <section> close ============================-->
+  <!-- ============================================-->
+
+
+
+
+  <!-- ============================================-->
+  <!-- <section> begin ============================-->
+  <section id="booking" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-2 text-dark">Nos départs groupe à l'étranger</h2>
+      <p class="text-muted mb-5">Trouvez et réservez votre voyage</p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-4 mb-4" *ngFor="let step of steps">
+          <div class="destination-card">
+            <div class="image-container">
+              <img [src]="step.image" alt="{{ step.title }}" />
+              <div class="content-box">
+                <h4>{{ step.title }}</h4>
+                <p>à partir de</p>
+                <h3>{{ step.price }}<span>TND</span></h3>
+                <button class="btn-profite">J'EN PROFITE</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+  <!-- <section> close ============================-->
+  <!-- ============================================-->
+
+
+
+
+  <!-- ============================================-->
+  <!-- <section> begin ============================-->
+  <section id="testimonials" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- 🧭 Texte gauche -->
+        <div class="col-lg-5 mb-4 mb-lg-0">
+          <h5 class="text-ziyara-orange fw-semibold mb-3 animate__animated animate__fadeInDown">
+             Avis voyageurs
+          </h5>
+          <h2 class="fw-bold text-dark display-6 mb-3 animate__animated animate__fadeInLeft">
+            Ce que nos clients disent <br />
+            de <span class="text-primary">ZIYARA</span>.
+          </h2>
+          <p class="text-muted animate__animated animate__fadeInUp">
+            Chaque expérience ZIYARA est unique — que ce soit un coucher de soleil à Djerba ,
+            une balade à Sidi Bou Said  ou un weekend à Tozeur .
+          </p>
+        </div>
+
+        <!-- 💬 Témoignages -->
+        <div class="col-lg-7">
+          <div id="carouselTestimonials" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-inner">
+
+              <!-- Témoignage 1 -->
+              <div class="carousel-item active">
+                <div class="testimonial-card shadow-lg">
+                  <div class="testimonial-avatar">
+                    <img src="assets/img/testimonial/user1.jpg" alt="Nadia Ben Ali" />
+                  </div>
+                  <p class="testimonial-text">
+                    “Une expérience incroyable avec ZIYARA ! Réservation rapide, équipe attentionnée
+                    et séjour parfait à Djerba. J’y retournerai sans hésiter !”
+                  </p>
+                  <h5 class="testimonial-name">Nadia Ben Ali</h5>
+                  <p class="testimonial-location">Tunis, Tunisie</p>
+                </div>
+              </div>
+
+              <!-- Témoignage 2 -->
+              <div class="carousel-item">
+                <div class="testimonial-card shadow-lg">
+                  <div class="testimonial-avatar">
+                    <img src="assets/img/testimonial/user2.jpg" alt="Karim Trabelsi" />
+                  </div>
+                  <p class="testimonial-text">
+                    “Grâce à ZIYARA, nous avons visité le Sud tunisien sans stress.
+                    Une organisation impeccable et des activités inoubliables.”
+                  </p>
+                  <h5 class="testimonial-name">Karim Trabelsi</h5>
+                  <p class="testimonial-location">Sousse, Tunisie</p>
+                </div>
+              </div>
+
+              <!-- Témoignage 3 -->
+              <div class="carousel-item">
+                <div class="testimonial-card shadow-lg">
+                  <div class="testimonial-avatar">
+                    <img src="assets/img/testimonial/user3.jpg" alt="Leila Haddad" />
+                  </div>
+                  <p class="testimonial-text">
+                    “J’ai réservé mon voyage à Hammamet avec ZIYARA, tout était parfait :
+                    hôtel, excursions, transfert. Bravo à l’équipe !”
+                  </p>
+                  <h5 class="testimonial-name">Leila Haddad</h5>
+                  <p class="testimonial-location">Paris, France</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Flèches -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselTestimonials" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselTestimonials" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- <section> close ============================-->
+  <!-- ============================================-->
+
+
+
+
+
+  <!-- ============================================-->
+  <!-- <section> begin ============================-->
+  <section id="daily-info" class="pt-6 pb-6">
+    <div
+      class="container position-relative text-center py-8 px-5"
+      style="background-color: rgba(223, 215, 249, 0.15); border-radius: 129px 20px 20px 20px;"
+    >
+      <!-- 🌤️ Icônes décoratives -->
+      <div class="position-absolute start-100 top-0 translate-middle ms-md-n3 ms-n4 mt-3">
+        <img src="assets/img/cta/send.png" style="max-width:70px;" alt="send icon" />
+      </div>
+      <div class="position-absolute end-0 top-0 z-index--1">
+        <img src="assets/img/cta/shape-bg2.png" width="264" alt="shape" />
+      </div>
+      <div class="position-absolute start-0 bottom-0 ms-3 z-index--1 d-none d-sm-block">
+        <img src="assets/img/cta/shape-bg1.png" style="max-width: 340px;" alt="shape" />
+      </div>
+
+      <!-- 🌞 Contenu principal -->
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+          <h2 class="fw-bold text-dark mb-4 fs-3">
+            ☀️ Aujourd’hui à <span class="text-primary">Hammamet</span> :
+            <span class="text-orange">26°C</span>, ciel dégagé
+          </h2>
+
+          <p class="lead mb-5 text-muted fs-5">
+            🧭 <strong>Destination du jour :</strong>
+            <span class="text-dark">Matmata</span> – Explorez ses maisons troglodytes !
+          </p>
+
+          <a
+            href="#"
+            class="btn btn-danger orange-gradient-btn px-4 py-2 fs--1 fw-semibold shadow-sm"
+            style="border-radius: 30px;"
+          >
+            Découvrir maintenant
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- <section> close ============================-->
+  <!-- ============================================-->
+
+
+
+
+  <!-- ============================================-->
+  <!-- <section> begin ============================-->
+
+  <!-- <section> close ============================-->
+  <!-- ============================================-->
+
+
+
+</main>
+
+<!-- ===============================================-->
+<!--    End of Main Content-->
+<!-- ===============================================-->
+
+
+
+
+<!-- ===============================================-->
+<!--    JavaScripts-->
+<!-- ===============================================-->
+
